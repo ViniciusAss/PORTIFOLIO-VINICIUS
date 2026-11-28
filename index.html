@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+  />
+  <title>Otávio Vinícius — Engenheiro de Software &amp; Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style/index.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       HERO STAGE (SWISS MONOCHROME EDITORIAL LAYOUT)
+       ====================================================================== -->
+  <section class="hero-gallery" id="inicio">
+    <div class="hero-frame-wrap">
+      <div class="hero-frame">
+        <!-- Top Editorial Bar -->
+        <header class="hero-topbar">
+          <a href="#inicio" class="hero-brand">&copy; Otávio Vinícius</a>
+          <a href="#sobre" class="hero-nav-link nav-about">Sobre</a>
+          <a href="#projetos" class="hero-nav-link nav-projects">Projetos</a>
+          <a href="#contato" class="hero-nav-link nav-contact">Contato</a>
+        </header>
+
+        <!-- Center Monochrome Portrait -->
+        <div class="hero-portrait-layer" aria-hidden="true">
+          <img
+            src="assets/img/otavio_editorial_bw_cutout.png"
+            data-fallback="assets/img/otavio_editorial_bw.jpg"
+            alt="Retrato editorial de Otávio Vinícius"
+            class="hero-portrait-img"
+          />
+        </div>
+
+        <!-- Bottom-Left Vertical Social Icons (Local Inline SVGs) -->
+        <div class="hero-socials" aria-label="Redes sociais">
+          <a href="https://github.com/ViniciusAss" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">
+            <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/otávio-vinicius-costa-de-assis-522492308" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn">
+            <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4.98 3.5A2.48 2.48 0 1 0 5 8.46 2.48 2.48 0 0 0 4.98 3.5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9Z" />
+            </svg>
+          </a>
+          <a href="#contato" data-contact="whatsapp" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="WhatsApp">
+            <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.32-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.65-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Bottom-Right Role Stack -->
+        <div class="hero-role-stack">
+          <p>Engenheiro de Software</p>
+          <p>Full Stack Developer</p>
+        </div>
+      </div>
+
+      <!-- Giant Edge-to-Edge Bleeding Display Name -->
+      <h1 class="hero-bleed-title">Otávio Vinícius</h1>
+    </div>
+
+    <a href="#sobre" class="hero-scroll-cue">
+      Explorar portfólio
+      <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 4a1 1 0 0 1 1 1v11.59l4.3-4.3a1 1 0 1 1 1.4 1.42l-6 6a1 1 0 0 1-1.4 0l-6-6a1 1 0 0 1 1.4-1.42l4.3 4.3V5a1 1 0 0 1 1-1Z" />
+      </svg>
+    </a>
+  </section>
+
+  <!-- ======================================================================
+       METRICS INDEX STRIP
+       ====================================================================== -->
+  <div class="editorial-wrap">
+    <div class="metrics-strip">
+      <div class="metric-cell">
+        <div class="metric-val">4º Sem.</div>
+        <div class="metric-lbl">Engenharia de Software<br />Uniamérica Descomplica</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-val">183h+</div>
+        <div class="metric-lbl">Formação Full Stack<br />Rocketseat Academy</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-val">-90%</div>
+        <div class="metric-lbl">Tempo de Processamento<br />Automação de Alvarás</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-val">BA / BR</div>
+        <div class="metric-lbl">Simões Filho &amp; Salvador<br />Remoto ou Híbrido</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       SOBRE
+       ====================================================================== -->
+  <section id="sobre" class="ed-section">
+    <div class="editorial-wrap">
+      <div class="ed-section-head">
+        <h2 class="ed-title">Sobre Mim</h2>
+      </div>
+
+      <div class="about-grid">
+        <dl class="about-meta-list">
+          <div class="about-meta-item">
+            <dt>Formação Acadêmica</dt>
+            <dd>
+              Engenharia de Software
+              <span>Uniamérica Descomplica — 4º Semestre (Em andamento)</span>
+            </dd>
+          </div>
+          <div class="about-meta-item">
+            <dt>Especialização Técnica</dt>
+            <dd>
+              Formação Full Stack Developer
+              <span>Rocketseat Academy (183h) + React Router 7 &amp; IA (20h)</span>
+            </dd>
+          </div>
+          <div class="about-meta-item">
+            <dt>Localização &amp; Disponibilidade</dt>
+            <dd>
+              Simões Filho / Salvador – BA
+              <span>Disponível para atuação remota e híbrida em todo o Brasil</span>
+            </dd>
+          </div>
+        </dl>
+
+        <div>
+          <p class="about-lead">
+            Sou <strong>Otávio Vinícius Costa De Assis</strong>, estudante de Engenharia de Software e desenvolvedor focado em unir interfaces modernas à automação de processos reais.
+          </p>
+          <p class="about-copy">
+            Minha transição para a tecnologia é sustentada por uma sólida bagagem administrativa e regulatória na <strong>Advice Outsourcing</strong> e na <strong>Farmácia BigFort</strong>. Foi exatamente a vivência diária com rotinas burocráticas que me inspirou a construir o sistema de automação de alvarás de Salvador.
+          </p>
+          <p class="about-copy">
+            Dedico meus estudos contínuos à <strong>Formação Full Stack da Rocketseat (183h+)</strong> e à construção de aplicações web em JavaScript, Node.js, React e Python que geram impacto operacional mensurável.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PROJETOS
+       ====================================================================== -->
+  <section id="projetos" class="ed-section">
+    <div class="editorial-wrap">
+      <div class="ed-section-head">
+        <h2 class="ed-title">Projetos Selecionados</h2>
+      </div>
+
+      <!-- Flagship Case Study -->
+      <article class="flagship-plate">
+        <div class="flagship-top">
+          <span class="flagship-tag">01 • Flagship System — Produção Ativa</span>
+          <a href="https://github.com/ViniciusAss" target="_blank" rel="noopener noreferrer" class="ed-btn-outline">
+            <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+            Ver no GitHub
+          </a>
+        </div>
+
+        <h3 class="flagship-title">Automação de Emissão de Alvarás de Funcionamento</h3>
+        <p class="flagship-desc">
+          Solução de engenharia desenvolvida para o ecossistema empresarial de Salvador. O sistema orquestra e automatiza todo o fluxo burocrático de licenciamento e certidões municipais, integrando extração de dados tabulares, preenchimento de cadastros de prefeitura e download automático dos documentos emitidos.
+        </p>
+
+        <div class="flagship-kpis">
+          <div class="kpi-box">
+            <h4>90% Menor Latência</h4>
+            <p>De horas de trabalho manual para processamento assíncrono em minutos.</p>
+          </div>
+          <div class="kpi-box">
+            <h4>Zero Erros Humanos</h4>
+            <p>Validação preliminar de CNPJ e dados cadastrais estruturados com Pandas.</p>
+          </div>
+          <div class="kpi-box">
+            <h4>100% Automatizado</h4>
+            <p>Selenium WebDriver + PyAutoGUI integrados em rotinas resilientes.</p>
+          </div>
+        </div>
+
+        <div class="tag-row">
+          <span class="ed-tag">Python 3</span>
+          <span class="ed-tag">Selenium WebDriver</span>
+          <span class="ed-tag">PyAutoGUI</span>
+          <span class="ed-tag">Pandas</span>
+          <span class="ed-tag">Web Scraping</span>
+          <span class="ed-tag">Process Automation</span>
+        </div>
+      </article>
+
+      <!-- Editorial Index of Other Projects -->
+      <div class="project-ledger">
+        <article class="ledger-row">
+          <span class="ledger-num">02</span>
+          <h3>Portfólio Editorial &amp; Design System</h3>
+          <p>Interface editorial monocromática responsiva com tipografia de grande escala, contraste adaptativo e arquitetura limpa em HTML5 e CSS3.</p>
+          <div class="tag-row">
+            <span class="ed-tag">HTML5</span>
+            <span class="ed-tag">CSS Moderno</span>
+            <span class="ed-tag">UI Design</span>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <span class="ledger-num">03</span>
+          <h3>API REST &amp; Backend Services</h3>
+          <p>Arquitetura de serviços e APIs RESTful em Node.js com persistência de dados, autenticação e documentação estruturada.</p>
+          <div class="tag-row">
+            <span class="ed-tag">Node.js</span>
+            <span class="ed-tag">Express</span>
+            <span class="ed-tag">APIs REST</span>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <span class="ledger-num">04</span>
+          <h3>React Router 7 + AI Interfaces</h3>
+          <p>Laboratório de novas tecnologias explorando React Router 7 com fluxos orientados a modelos de inteligência artificial.</p>
+          <div class="tag-row">
+            <span class="ed-tag">React</span>
+            <span class="ed-tag">Router v7</span>
+            <span class="ed-tag">IA Generativa</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       STACK & CAPACIDADES
+       ====================================================================== -->
+  <section id="stack" class="ed-section">
+    <div class="editorial-wrap">
+      <div class="ed-section-head">
+        <h2 class="ed-title">Tecnologias &amp; Stack</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-cell">
+          <h3>JavaScript</h3>
+          <span class="stack-cat">Full Stack Web</span>
+          <p>Aplicações web modernas, APIs escaláveis e interfaces reativas de alto desempenho.</p>
+          <div class="tag-row">
+            <span class="ed-tag">Node.js</span>
+            <span class="ed-tag">React</span>
+          </div>
+        </div>
+
+        <div class="stack-cell">
+          <h3>Python</h3>
+          <span class="stack-cat">Automação &amp; Dados</span>
+          <p>Automações corporativas, raspagem de dados e rotinas para eliminação de tarefas manuais.</p>
+          <div class="tag-row">
+            <span class="ed-tag">Selenium WebDriver</span>
+            <span class="ed-tag">PyAutoGUI</span>
+            <span class="ed-tag">Pandas</span>
+          </div>
+        </div>
+
+        <div class="stack-cell">
+          <h3>HTML5 &amp; CSS3</h3>
+          <span class="stack-cat">Design &amp; Interface</span>
+          <p>Construção de layouts responsivos, sistemas de design consistentes e interfaces acessíveis.</p>
+          <div class="tag-row">
+            <span class="ed-tag">Layouts Responsivos</span>
+            <span class="ed-tag">CSS Moderno</span>
+            <span class="ed-tag">Acessibilidade</span>
+          </div>
+        </div>
+
+        <div class="stack-cell">
+          <h3>Engenharia &amp; Ferramentas</h3>
+          <span class="stack-cat">Práticas &amp; Ecossistema</span>
+          <p>Controle de versão colaborativo, arquitetura de APIs e fluxos potencializados por IA.</p>
+          <div class="tag-row">
+            <span class="ed-tag">Git &amp; GitHub</span>
+            <span class="ed-tag">APIs REST</span>
+            <span class="ed-tag">Integração com IA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       TRAJETÓRIA
+       ====================================================================== -->
+  <section id="trajetoria" class="ed-section">
+    <div class="editorial-wrap">
+      <div class="ed-section-head">
+        <h2 class="ed-title">Trajetória</h2>
+      </div>
+
+      <div class="exp-list">
+        <div class="exp-row">
+          <div>
+            <div class="exp-date">Mai/2025 — Out/2026</div>
+            <span class="exp-badge">Experiência Recente</span>
+          </div>
+          <div class="exp-body">
+            <h3>Assistente de Procuradoria</h3>
+            <div class="exp-org">Advice Outsourcing LTDA</div>
+            <p>Registro empresarial, alterações contratuais, baixa empresarial e emissão de certidões e alvarás. Essa vivência prática serviu como catalisador direto para o desenvolvimento do sistema de automação de emissão de alvarás.</p>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div>
+            <div class="exp-date">Jan/2022 — Abr/2025</div>
+          </div>
+          <div class="exp-body">
+            <h3>Auxiliar Administrativo</h3>
+            <div class="exp-org">Farmácia BigFort</div>
+            <p>Gestão de rotinas administrativas, controle rigoroso de notas fiscais, boletos, conciliações e atendimento ao cliente, consolidando disciplina operacional e visão de processos de negócio.</p>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div>
+            <div class="exp-date">2024 — Presente</div>
+            <span class="exp-badge">Graduação</span>
+          </div>
+          <div class="exp-body">
+            <h3>Engenharia de Software (4º Semestre)</h3>
+            <div class="exp-org">Uniamérica Descomplica</div>
+            <p>Formação acadêmica em andamento com foco em Programação Orientada a Objetos, engenharia de requisitos, arquitetura de sistemas web e metodologias ágeis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       CONTATO (INVERTED MONOCHROME FOOTER)
+       ====================================================================== -->
+  <footer id="contato" class="contact-dark">
+    <div class="editorial-wrap">
+      <div class="contact-grid">
+        <div>
+          <h2 class="contact-big">Vamos conversar.</h2>
+          <p class="contact-sub">
+            Aberto para novas oportunidades em Desenvolvimento Full Stack, projetos de automação sob medida e aplicações web modernas.
+          </p>
+          <a
+            href="#contato"
+            data-contact="whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-dark-primary"
+          >
+            <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.32-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.65-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+            </svg>
+            Iniciar conversa no WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-links">
+          <a href="#contato" data-contact="whatsapp" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+            <strong>WhatsApp</strong>
+            <span data-contact-display="whatsapp">Contato direto &nearr;</span>
+          </a>
+          <a href="#contato" data-contact="email" class="contact-link-row">
+            <strong>E-mail</strong>
+            <span data-contact-display="email">Enviar mensagem &nearr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/otávio-vinicius-costa-de-assis-522492308" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+            <strong>LinkedIn</strong>
+            <span>otávio-vinicius-costa-de-assis &nearr;</span>
+          </a>
+          <a href="https://github.com/ViniciusAss" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+            <strong>GitHub</strong>
+            <span>github.com/ViniciusAss &nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Otávio Vinícius Costa De Assis</span>
+        <span>Simões Filho / Salvador — BA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

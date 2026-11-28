@@ -1,0 +1,313 @@
+/* ==========================================================================
+   SECTIONS — METRICS, ABOUT, PROJECTS, STACK & EXPERIENCE
+   ========================================================================== */
+
+/* Metrics Strip */
+.metrics-strip {
+  border-top: 1px solid var(--hairline);
+  padding: 36px 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.metric-cell {
+  border-left: 1px solid var(--hairline);
+  padding-left: 20px;
+}
+
+.metric-cell:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+
+.metric-val {
+  font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+.metric-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+}
+
+/* Sobre (Asymmetric Editorial Manifesto) */
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.35fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.about-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-meta-item {
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+}
+
+.about-meta-item dt {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.about-meta-item dd {
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.about-meta-item dd span {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.about-lead {
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+
+.about-lead strong {
+  font-weight: 600;
+}
+
+.about-copy {
+  font-size: 1.02rem;
+  color: var(--ink-muted);
+  line-height: 1.75;
+  margin-bottom: 18px;
+  max-width: 62ch;
+}
+
+.about-copy strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Projetos (Flagship Plate + Editorial Ledger) */
+.flagship-plate {
+  background: var(--surface-light);
+  border: 1.5px solid var(--ink);
+  border-radius: 18px;
+  padding: clamp(28px, 4vw, 48px);
+  margin-bottom: 40px;
+}
+
+.flagship-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.flagship-tag {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.flagship-title {
+  font-size: clamp(1.6rem, 3vw, 2.45rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.flagship-desc {
+  font-size: 1.03rem;
+  color: var(--ink-muted);
+  line-height: 1.72;
+  max-width: 76ch;
+  margin-bottom: 30px;
+}
+
+.flagship-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 24px 0;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 24px;
+}
+
+.kpi-box h4 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+
+.kpi-box p {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.project-ledger {
+  border-top: 1px solid var(--hairline);
+}
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: 72px 1.1fr 1.4fr 1fr;
+  gap: 24px;
+  align-items: start;
+  padding: 28px 12px;
+  border-bottom: 1px solid var(--hairline);
+  transition: background-color 0.25s var(--ease), padding-left 0.25s var(--ease);
+}
+
+.ledger-row:hover {
+  background-color: rgba(17, 17, 17, 0.04);
+  padding-left: 20px;
+}
+
+.ledger-num {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  padding-top: 4px;
+}
+
+.ledger-row h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.ledger-row p {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+/* Stack & Capacidades (2x2 Swiss Matrix) */
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.stack-cell {
+  padding: 32px;
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-light);
+  transition: border-color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.stack-cell:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.stack-cell h3 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+
+.stack-cat {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+
+.stack-cell p {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+/* Trajetória (Typographic Ledger) */
+.exp-list {
+  border-top: 1px solid var(--hairline);
+}
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.exp-date {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.exp-badge {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+
+.exp-body h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.exp-org {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+
+.exp-body p {
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  line-height: 1.7;
+  max-width: 68ch;
+}

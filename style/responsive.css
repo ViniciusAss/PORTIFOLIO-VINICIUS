@@ -1,0 +1,132 @@
+/* ==========================================================================
+   RESPONSIVE ADAPTATION — TABLET & MOBILE BREAKPOINTS
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .hero-frame-wrap {
+    aspect-ratio: auto;
+    min-height: 540px;
+    height: 76vh;
+  }
+
+  .hero-bleed-title {
+    width: 104%;
+    font-size: clamp(2.8rem, 11.8vw, 6.2rem);
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .metric-cell:nth-child(3) {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flagship-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .ledger-row {
+    grid-template-columns: 52px 1fr;
+    gap: 12px 16px;
+  }
+
+  .ledger-row p,
+  .ledger-row .tag-row {
+    grid-column: 2;
+  }
+
+  .stack-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .editorial-wrap {
+    padding: 0 20px;
+  }
+
+  .ed-section {
+    padding: 54px 0 64px;
+  }
+
+  .hero-gallery {
+    padding: 10px 14px 44px;
+  }
+
+  .hero-frame-wrap {
+    min-height: 500px;
+    height: 78vh;
+  }
+
+  .hero-topbar {
+    padding: 18px 20px;
+    grid-template-columns: 1fr auto auto;
+    gap: 14px;
+  }
+
+  .hero-nav-link.nav-about {
+    display: none;
+  }
+
+  .hero-portrait-img {
+    height: 76%;
+    width: auto;
+    max-width: none;
+  }
+
+  .hero-bleed-title {
+    top: 63%;
+    width: 106%;
+    font-size: clamp(2.5rem, 12.6vw, 3.8rem);
+  }
+
+  .hero-socials {
+    left: 18px;
+    bottom: 20px;
+    gap: 10px;
+  }
+
+  .hero-role-stack {
+    right: 20px;
+    bottom: 20px;
+    text-align: right;
+  }
+
+  .hero-role-stack p {
+    font-size: 1.15rem;
+  }
+
+  .metrics-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-cell {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid var(--hairline);
+    padding-top: 16px;
+  }
+
+  .metric-cell:first-child {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .exp-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .contact-link-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

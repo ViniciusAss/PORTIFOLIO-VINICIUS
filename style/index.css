@@ -1,0 +1,8 @@
+/* ==========================================================================
+   OTÁVIO VINÍCIUS — EDITORIAL PORTFOLIO STYLESHEET ENTRYPOINT
+   ========================================================================== */
+@import url('./global.css');
+@import url('./hero.css');
+@import url('./sections.css');
+@import url('./footer.css');
+@import url('./responsive.css');

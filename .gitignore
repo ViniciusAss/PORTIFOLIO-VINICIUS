@@ -1,0 +1,30 @@
+# Environment variables & sensitive personal data
+.env
+.env.*
+!.env.example
+
+# Local SQLite database (personal/sensitive data stored outside source code)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# AI agent / local IDE / tooling metadata
+.agent/
+.agents/
+.claude/
+.gemini/
+.impeccable/
+PRODUCT.md
+
+# Raw source assets not served in production
+assets/img/eu.jpeg
+
+# Dependencies, build & OS noise
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db

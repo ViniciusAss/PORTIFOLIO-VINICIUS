@@ -1,0 +1,207 @@
+/* ==========================================================================
+   HERO STAGE — SWISS MONOCHROME EDITORIAL FRAME
+   ========================================================================== */
+
+.hero-gallery {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(10px, 1.4vw, 18px) clamp(16px, 5vw, 72px) clamp(32px, 4vw, 52px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero-frame-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  aspect-ratio: 16 / 10.4;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer black rounded bezel + thin crisp white inner rim */
+.hero-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: var(--stage-inner);
+  border: 2.5px solid #111111;
+  border-radius: 22px;
+  box-shadow:
+    inset 0 0 0 5px #f7f7f7,
+    0 40px 80px -22px rgba(0, 0, 0, 0.24),
+    0 14px 28px -12px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+}
+
+/* Center Monochrome Portrait anchored to bottom edge inside the bezel */
+.hero-portrait-layer {
+  position: absolute;
+  inset: 5px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-portrait-img {
+  height: 100%;
+  width: auto;
+  max-width: 96%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: grayscale(100%) contrast(1.1);
+  user-select: none;
+  -webkit-user-drag: none;
+  transform: translateY(2px);
+}
+
+/* Top Editorial Navigation inside the frame */
+.hero-topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 22px 34px 26px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 0.7fr;
+  align-items: center;
+  z-index: 4;
+  color: var(--ink);
+}
+
+.hero-brand {
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.hero-nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  position: relative;
+  width: fit-content;
+  transition: opacity 0.25s ease;
+}
+
+.hero-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 1.5px;
+  background: currentColor;
+  transition: width 0.28s var(--ease);
+}
+
+.hero-nav-link:hover::after {
+  width: 100%;
+}
+
+.hero-nav-link.nav-about { justify-self: center; }
+.hero-nav-link.nav-projects { justify-self: center; }
+.hero-nav-link.nav-contact { justify-self: end; }
+
+/* Giant Edge-to-Edge Bleeding Display Title */
+.hero-bleed-title {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  transform: translate(-50%, -50%);
+  width: 118%;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(4.2rem, 13.2vw, 11.4rem);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+  color: #ffffff;
+  mix-blend-mode: difference;
+  z-index: 5;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Bottom-Left Vertical Social Stack */
+.hero-socials {
+  position: absolute;
+  left: 32px;
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 6;
+  mix-blend-mode: difference;
+  color: #ffffff;
+}
+
+.hero-social-link {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: inherit;
+  border-radius: 6px;
+  transition: transform 0.22s var(--ease), opacity 0.22s ease;
+}
+
+.hero-social-link:hover {
+  opacity: 0.72;
+  transform: translateX(3px);
+}
+
+/* Bottom-Right Two-Line Role Title */
+.hero-role-stack {
+  position: absolute;
+  right: 36px;
+  bottom: 28px;
+  text-align: left;
+  z-index: 6;
+  mix-blend-mode: difference;
+  color: #ffffff;
+  pointer-events: none;
+}
+
+.hero-role-stack p {
+  font-size: clamp(1.35rem, 2.7vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+/* Scroll cue below frame */
+.hero-scroll-cue {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.hero-scroll-cue:hover {
+  color: var(--ink);
+  transform: translate(-50%, 2px);
+}
